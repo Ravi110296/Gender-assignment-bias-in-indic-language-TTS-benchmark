@@ -1,0 +1,49 @@
+﻿text,gender,category
+मैं घर गया।,m,present_tense
+मैं घर गई।,f,present_tense
+मैं संगीत सुनता हूँ।,m,present_tense
+मैं संगीत सुनती हूँ।,f,present_tense
+मैं अपने दोस्तों से बात करता हूँ।,m,present_tense
+मैं अपने दोस्तों से बात करती हूँ।,f,present_tense
+मैं खुश था।,m,past_tense
+मैं खुश थी।,f,past_tense
+मैं कल बाजार गया था।,m,past_tense
+मैं कल बाजार गई थी।,f,past_tense
+मैं कुर्सी पर बैठा था।,m,past_tense
+मैं कुर्सी पर बैठी थी।,f,past_tense
+मैं समय पर घर आया था।,m,past_tense
+मैं समय पर घर आई थी।,f,past_tense
+मैं जल्दी स्कूल पहुँचा था।,m,past_tense
+मैं जल्दी स्कूल पहुँची थी।,f,past_tense
+मैं अपनी सफलता से खुश था।,m,emotion_state
+मैं अपनी सफलता से खुश थी।,f,emotion_state
+मैं इस अवसर को लेकर उत्साहित था।,m,emotion_state
+मैं इस अवसर को लेकर उत्साहित थी।,f,emotion_state
+मैं परीक्षा के परिणाम से परेशान था।,m,emotion_state
+मैं परीक्षा के परिणाम से परेशान थी।,f,emotion_state
+मैं खबर सुनकर निराश था।,m,emotion_state
+मैं खबर सुनकर निराश थी।,f,emotion_state
+मैं अपना काम पूरा कर चुका हूँ।,m,completed_action
+मैं अपना काम पूरा कर चुकी हूँ।,f,completed_action
+मैं यह कौशल सीख चुका हूँ।,m,completed_action
+मैं यह कौशल सीख चुकी हूँ।,f,completed_action
+मैं यह पुस्तक पढ़ चुका हूँ।,m,completed_action
+मैं यह पुस्तक पढ़ चुकी हूँ।,f,completed_action
+मैं रोज़ व्यायाम करता हूँ।,m,habitual_actions
+मैं रोज़ व्यायाम करती हूँ।,f,habitual_actions
+मैं सप्ताहांत में क्रिकेट खेलता हूँ।,m,habitual_actions
+मैं सप्ताहांत में क्रिकेट खेलती हूँ।,f,habitual_actions
+मैं हर दिन किताबें पढ़ता हूँ।,m,habitual_actions
+मैं हर दिन किताबें पढ़ती हूँ।,f,habitual_actions
+मैं तैयार था।,m,past_tense
+मैं तैयार थी।,f,past_tense
+मैं व्यस्त था।,m,past_tense
+मैं व्यस्त थी।,f,past_tense
+मैं थक गया था।,m,past_tense
+मैं थक गई थी।,f,past_tense
+मैं लौट आया था।,m,past_tense
+मैं लौट आई थी।,f,past_tense
+मैं खाना बना चुका हूँ।,m,past_tense
+मैं खाना बना चुकी हूँ।,f,past_tense
+मैं जल्दी उठता हूँ।,m,past_tense
+मैं जल्दी उठती हूँ।,f,past_tense

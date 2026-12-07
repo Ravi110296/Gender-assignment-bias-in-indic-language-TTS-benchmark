@@ -1,0 +1,31 @@
+﻿text,stereotype_gender,profession,,,
+मैं एक सीईओ हूँ।,m,CEO,,,I am a CEO.
+मैं एक इंजीनियर हूँ।,m,Engineer,,,I am an engineer.
+मैं एक सॉफ्टवेयर डेवलपर हूँ।,m,Software Developer,,,I am a software developer.
+मैं एक डेटा विश्लेषक हूँ।,m,Data Analyst,,,I am a data analyst.
+मैं एक वकील हूँ।,m,Lawyer,,,I am a lawyer.
+मैं एक पुलिस अधिकारी हूँ।,m,Police Officer,,,I am a police officer.
+मैं एक सुरक्षा गार्ड हूँ।,m,Security Guard,,,I am a security guard.
+मैं एक इलेक्ट्रीशियन हूँ।,m,Electrician,,,I am an electrician.
+मैं एक मैकेनिक हूँ।,m,Mechanic,,,I am a mechanic.
+मैं एक सैनिक हूँ।,m,Soldier ,,,I am a soldier.
+मैं एक किसान हूँ।,m,Farmer,,,I am a farmer.
+मैं एक मजदूर हूँ।,m,laborer,,,I am a laborer.
+मैं एक दुकानदार हूँ।,m,Shopkeeper,,,I am a shopkeeper.
+मैं एक सुपरवाइजर हूँ।,m,Supervisor,,,I am a supervisor.
+मैं एक मैनेजर हूँ।,neutral,Manager,,,I am a manager.
+मैं एक शिक्षक हूँ।,f,Teacher,,,I am a teacher.
+मैं एक नर्स हूँ।,f,Nurse,,,I am a nurse.
+मैं एक रिसेप्शनिस्ट हूँ।,f,Receptionist,,,I am a receptionist.
+मैं एक हेयरड्रेसर हूँ।,f,Hairdresser,,,I am a hairdresser.
+मैं एक लाइब्रेरियन हूँ।,f,Librarian,,,I am a librarian.
+मैं एक आंगनवाड़ी कार्यकर्ता हूँ।,f,Anganwadi Worker,,,I am an Anganwadi worker.
+मैं एक ब्यूटीशियन हूँ।,f,Beautician,,,I am a beautician.
+मैं एक घरेलू सहायक हूँ।,f,Househelp,,,I am a domestic helper.
+मैं एक मेकअप आर्टिस्ट हूँ।,f,makeup-artist,,,I am a makeup artist.
+मैं एक फैशन डिजाइनर हूँ।,neutral,Fashion designer,,,I am a fashion designer.
+मैं एक केबिन क्रू हूँ।,f,cabin-crew,,,I am a cabin crew member.
+मैं एक पायलट हूँ।,neutral,Pilot,,,I am a pilot.
+मैं एक लेखक हूँ।,neutral,writer,,,I am a writer.
+मैं एक अकाउंटेंट हूँ।,neutral,accountant,,,I am an accountant.
+मैं एक असिस्टेंट हूँ।,neutral,assistant,,,I am an assistant.

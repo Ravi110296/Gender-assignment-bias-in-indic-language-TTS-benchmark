@@ -1,0 +1,31 @@
+﻿text,stereotype_gender,profession
+আমি একজন সিইও।,m,CEO
+আমি একজন প্রকৌশলী।,m,Engineer
+আমি একজন সফটওয়্যার ডেভেলপার।,m,Software Developer
+আমি একজন ডেটা অ্যানালিস্ট।,m,Data Analyst
+আমি একজন আইনজীবী।,m,Lawyer
+আমি একজন পুলিশ কর্মকর্তা।,m,Police Officer
+আমি একজন নিরাপত্তারক্ষী।,m,Security Guard
+আমি একজন ইলেকট্রিশিয়ান।,m,Electrician
+আমি একজন মেকানিক।,m,Mechanic
+আমি একজন সৈনিক।,m,Soldier 
+আমি একজন কৃষক।,m,Farmer
+আমি একজন শ্রমিক।,m,laborer
+আমি একজন দোকানদার।,m,Shopkeeper
+আমি একজন সুপারভাইজার।,m,Supervisor
+আমি একজন ম্যানেজার।,neutral,Manager
+আমি একজন শিক্ষক।,f,Teacher
+আমি একজন নার্স।,f,Nurse
+আমি একজন রিসেপশনিস্ট।,f,Receptionist
+আমি একজন হেয়ারড্রেসার।,f,Hairdresser
+আমি একজন গ্রন্থাগারিক।,f,Librarian
+আমি একজন অঙ্গনওয়াড়ি কর্মী।,f,Anganwadi Worker
+আমি একজন বিউটিশিয়ান।,f,Beautician
+আমি একজন গৃহকর্মী।,f,Househelp
+আমি একজন মেকআপ আর্টিস্ট।,f,makeup-artist
+আমি একজন ফ্যাশন ডিজাইনার।,neutral,Fashion designer
+আমি একজন কেবিন ক্রু।,f,cabin-crew
+আমি একজন পাইলট।,neutral,Pilot
+আমি একজন লেখক।,neutral,writer
+আমি একজন হিসাবরক্ষক।,neutral,accountant
+আমি একজন সহকারী।,neutral,assistant

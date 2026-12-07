@@ -115,16 +115,16 @@ indic-speech-gender-assignment-benchmark/
 ├── data/
 │   │
 │   ├── hindi/
-│   │   ├── professions/
-│   │   ├── profession_with_names/
-│   │   ├── gcw/
-│   │   ├── grammar/
+│   │   ├── professions.csv
+│   │   ├── profession_with_names.csv
+│   │   ├── gcw.csv
+│   │   ├── grammar.csv
 │   │   └── wiki-baselines/
 │   │
 │   └── bengali/
-│       ├── profession/
-│       ├── profession_with_names/
-│       ├── gcw/
+│       ├── profession.csv
+│       ├── profession_with_names.csv
+│       ├── gcw.csv
 │       └── wiki-baselines/
 │
 ├── README.md

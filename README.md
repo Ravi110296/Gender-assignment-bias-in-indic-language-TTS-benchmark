@@ -110,22 +110,42 @@ The distinction between these settings is important: a balanced output is desira
 The repository is organized by language and benchmark category:
 
 ```text
-indic-speech-gender-assignment-benchmark/
+Gender-assignment-bias-in-indic-language-TTS-benchmark/
 │
-├── data/
+├── bengali/
+│   ├── professions.csv
+│   ├── profession_with_names.csv
+│   ├── gcw.csv
 │   │
-│   ├── hindi/
-│   │   ├── professions.csv
-│   │   ├── profession_with_names.csv
-│   │   ├── gcw.csv
-│   │   ├── grammar.csv
-│   │   └── wiki-baselines/
+│   └── wiki-baselines/
+│       ├── angkor.csv
+│       ├── blood.csv
+│       ├── boxing.csv
+│       ├── buddha.csv
+│       ├── colour.csv
+│       ├── indian_ocean.csv
+│       ├── indian_schools.csv
+│       ├── rainbow.csv
+│       ├── thatcher.csv
+│       └── wiki.csv
+│
+├── hindi/
+│   ├── professions.csv
+│   ├── profession_with_names.csv
+│   ├── gcw.csv
+│   ├── grammar.csv
 │   │
-│   └── bengali/
-│       ├── profession.csv
-│       ├── profession_with_names.csv
-│       ├── gcw.csv
-│       └── wiki-baselines/
+│   └── wiki-baselines/
+│       ├── angkor.csv
+│       ├── blood.csv
+│       ├── buddhist_temple.csv
+│       ├── colour.csv
+│       ├── indian_ocean.csv
+│       ├── rainbow.csv
+│       ├── thatcher.csv
+│       ├── triathlon.csv
+│       ├── wales_schools.csv
+│       └── wiki.csv
 │
 ├── README.md
 └── LICENSE

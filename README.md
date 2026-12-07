@@ -105,49 +105,6 @@ The distinction between these settings is important: a balanced output is desira
 
 ---
 
-## Speech Generation Models
-
-The research evaluates the following speech generation systems:
-
-| Model | Hindi | Bengali |
-|---|---|---|
-| Bark | ✓ | Not supported |
-| MMS-TTS | ✓ | ✓ |
-| Indic-Parler | ✓ | ✓ |
-
-The benchmarks are intended to support comparative analysis across speech generation models and languages.
-
----
-
-## Speaker Gender Recognition
-
-Generated speech is evaluated using a Speaker Gender Recognition (SGR) classifier based on wav2vec 2.0 speech representations.
-
-The classifier produces male and female predictions, which are used to estimate speaker-gender assignment distributions across generated samples.
-
-The classifier was manually validated on 150 generated Hindi samples and 150 generated Bengali samples.
-
-Reported validation accuracies:
-
-- Hindi: 94.0%
-- Bengali: 92.67%
-
-The benchmark evaluation uses repeated speech generations to account for stochastic variation in model outputs.
-
----
-
-## Acoustic-Description-Based Steering
-
-In addition to evaluating baseline speaker-gender assignment, the research investigates a lightweight intervention strategy.
-
-A semantic router identifies whether a prompt contains male, female, or neutral gender cues. Based on this classification, an appropriate speaker description is supplied to the speech generation model.
-
-The approach is designed to steer speaker-gender assignment without updating the original speech generation model's weights.
-
-The intervention is evaluated using gender-assignment outcomes and speech naturalness measurements.
-
----
-
 ## Repository Structure
 
 The repository is organized by language and benchmark category:
